@@ -1,0 +1,39 @@
+{
+    "name": "pdfgigi/pdfgigi",
+    "description": "Official client for the PDFGigi API: make PDFs from templates and JSON, HTML or a web address.",
+    "type": "library",
+    "keywords": ["pdf", "pdf-generation", "html-to-pdf", "url-to-pdf", "pdf-api", "invoice", "e-invoice", "factur-x", "xrechnung", "pdfgigi"],
+    "homepage": "https://pdfgigi.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Konsepto d.o.o.",
+            "email": "pdfgigi@konsepto.si",
+            "homepage": "https://pdfgigi.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "PdfGigi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PdfGigi\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

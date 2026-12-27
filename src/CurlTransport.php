@@ -49,14 +49,12 @@ final class CurlTransport implements Transport
         if ($result === false || !is_string($result)) {
             $errno = curl_errno($ch);
             $error = curl_error($ch);
-            curl_close($ch);
             if ($errno === CURLE_OPERATION_TIMEDOUT) {
                 throw new TimeoutException("No answer within {$timeoutSeconds} s.");
             }
             throw new ConnectionException("Could not reach {$url}: {$error}");
         }
         $status = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
-        curl_close($ch);
 
         return new HttpResponse($status, $received, $result);
     }

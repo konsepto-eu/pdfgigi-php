@@ -11,7 +11,7 @@ namespace PdfGigi;
  */
 final class Endpoints
 {
-    public const VERSION = '0.1.1';
+    public const VERSION = '0.2.0';
 
     /** The live API. */
     public const DEFAULT_BASE_URL = 'https://api.pdfgigi.com';

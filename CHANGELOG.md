@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 (2026-12-31)
+
+`createShare` takes `verifyRecipient`: on paid plans only the `sendTo` address can open the link, after a one-time code we e-mail to it.
+
 ## 0.1.1 (2026-12-27)
 
 No more `curl_close()` deprecation notice on PHP 8.5. The call has had no effect since PHP 8.0, so nothing else changes.

@@ -222,8 +222,9 @@ final class PdfGigi
         ?bool $noDownload = null,
         ?string $sendTo = null,
         ?string $webhook = null,
+        ?bool $verifyRecipient = null,
     ): array {
-        $body = self::clean(['fileId' => $fileId, 'language' => $language, 'endDate' => $endDate, 'noDownload' => $noDownload, 'sendTo' => $sendTo, 'webhook' => $webhook]);
+        $body = self::clean(['fileId' => $fileId, 'language' => $language, 'endDate' => $endDate, 'noDownload' => $noDownload, 'sendTo' => $sendTo, 'verifyRecipient' => $verifyRecipient, 'webhook' => $webhook]);
 
         return self::json($this->send('createShare', json: $body));
     }
